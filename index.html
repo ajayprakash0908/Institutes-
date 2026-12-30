@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Receptionist for Private Colleges | JobGen.AI</title>
+  <meta name="description" content="Never lose a college enquiry to voicemail. Jenny answers course and intake calls and Olivia follows up leads for Australian colleges. Book a demo." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jobgen.ai/industries/institutes/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:site_name" content="JobGen.AI" />
+  <meta property="og:title" content="AI Receptionist for Private Colleges | JobGen.AI" />
+  <meta property="og:description" content="Never lose a college enquiry to voicemail. Jenny answers course and intake calls and Olivia follows up leads for Australian colleges. Book a demo." />
+  <meta property="og:url" content="https://jobgen.ai/industries/institutes/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Receptionist for Private Colleges | JobGen.AI" />
+  <meta name="twitter:description" content="Never lose a college enquiry to voicemail. Jenny answers course and intake calls and Olivia follows up leads for Australian colleges. Book a demo." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "JobGen AI Pty Ltd",
+        "legalName": "JobGen AI Pty Ltd",
+        "url": "https://jobgen.ai/",
+        "logo": "https://jobgen.ai/assets/jobgen-logo.png",
+        "email": "hello@jobgen.ai",
+        "telephone": "+61 2 8395 0088",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Level 49, 8 Parramatta Square",
+          "addressLocality": "Parramatta",
+          "addressRegion": "NSW",
+          "postalCode": "2150",
+          "addressCountry": "AU"
+        },
+        "taxID": "71 696 826 561"
+      },
+      {
+        "@type": "Service",
+        "name": "AI Receptionist for Private Colleges and Institutes",
+        "serviceType": "AI Receptionist and Lead Follow-Up",
+        "provider": {
+          "@type": "Organization",
+          "name": "JobGen AI Pty Ltd",
+          "url": "https://jobgen.ai/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        "description": "For private colleges and language institutes: Jenny sorts and answers calls and books counselling or placement tests. Olivia follows up consented leads.",
+        "url": "https://jobgen.ai/industries/institutes/",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "AUD",
+          "price": "99",
+          "description": "From $99/month AUD incl. GST, 300 call minutes, no lock-in."
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://jobgen.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://jobgen.ai/industries/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Institutes",
+            "item": "https://jobgen.ai/industries/institutes/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0B1033;
+      --teal: #159CAC;
+      --teal-bright: #6FE3EC;
+      --teal-pale: #E3F7F9;
+      --blue-pale: #F3F7FF;
+      --white: #FFFFFF;
+      --grey: #5B6478;
+      --red: #C81E3A;
+      --red-pale: #FDECEF;
+      --radius: 18px;
+      --radius-lg: 22px;
+      --shadow-teal: 8px 8px 0 var(--teal);
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: var(--teal); }
+    :focus-visible {
+      outline: 3px solid var(--teal-bright);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+    .teal { color: var(--teal); }
+    .teal-bright { color: var(--teal-bright); }
+    .muted { color: var(--grey); }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+    }
+    h1 { font-size: clamp(2.35rem, 4.6vw, 3.6rem); }
+    h2 { font-size: clamp(1.85rem, 3.3vw, 2.75rem); line-height: 1.12; }
+    h3 { font-size: 1.2rem; line-height: 1.25; }
+    p { margin: 0; }
+
+    /* Sections */
+    .section { padding: 78px 0; background: var(--white); }
+    .section.pale { background: var(--blue-pale); }
+    .section.navy { background: var(--navy); color: var(--white); }
+    .section-head { max-width: 760px; margin-bottom: 40px; }
+    .section-head p { margin-top: 14px; font-size: 1.06rem; color: var(--grey); }
+    .section.navy .section-head p { color: #CBD5E1; }
+
+    /* Cards & Buttons */
+    .card {
+      background: var(--white);
+      border: 1.5px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .card.featured { box-shadow: var(--shadow-teal); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      font-family: inherit; font-weight: 700; font-size: 0.96rem;
+      padding: 13px 22px; border-radius: 12px;
+      text-decoration: none; cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .btn-primary {
+      background: var(--navy); color: var(--white);
+      border: 1.5px solid var(--navy);
+      box-shadow: 0 4px 0 var(--teal);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--teal); }
+    .btn-secondary {
+      background: var(--white); color: var(--navy);
+      border: 1.5px solid var(--navy);
+    }
+    .btn-secondary:hover { background: var(--teal-pale); }
+    .btn-light {
+      background: var(--white); color: var(--navy);
+      border: 1.5px solid var(--white);
+      box-shadow: 0 4px 0 var(--teal-bright);
+    }
+    .btn-light:hover { transform: translateY(-2px); }
+    .btn-outline-light {
+      background: transparent; color: var(--white);
+      border: 1.5px solid var(--teal-bright);
+    }
+    .btn-outline-light:hover { background: rgba(111, 227, 236, 0.12); }
+
+    /* 1. Sticky floating nav */
+    .nav-wrap {
+      position: sticky; top: 14px; z-index: 60;
+      padding: 0 16px;
+    }
+    .nav {
+      max-width: var(--max); margin: 0 auto;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid var(--navy);
+      border-radius: 999px;
+      padding: 10px 14px 10px 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      box-shadow: 0 8px 24px -14px rgba(11, 16, 51, 0.25);
+    }
+    .nav-logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--navy); font-weight: 800; font-size: 1.05rem;
+    }
+    .nav-logo img { height: 28px; width: auto; }
+    .nav-links {
+      display: flex; align-items: center; gap: 22px;
+      font-size: 0.9rem; font-weight: 600;
+    }
+    .nav-links a { color: var(--navy); text-decoration: none; }
+    .nav-links a:hover { color: var(--teal); }
+    .nav .btn { padding: 10px 18px; font-size: 0.88rem; border-radius: 999px; }
+
+    /* 2. Hero */
+    .hero { padding: 48px 0 64px; background: var(--white); }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
+    }
+    .hero-lead {
+      margin-top: 20px; font-size: 1.12rem; color: var(--grey); max-width: 560px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .hero-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .chip-pale {
+      background: var(--teal-pale); color: var(--navy);
+      border: 1.5px solid var(--teal);
+      border-radius: 999px; padding: 7px 14px;
+      font-size: 0.84rem; font-weight: 700;
+    }
+
+    .hero-visual { position: relative; padding: 18px 10px 28px; }
+    .hero-frame {
+      background: var(--blue-pale);
+      border: 1.5px solid var(--navy);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-teal);
+      overflow: hidden;
+    }
+    .hero-caption {
+      font-size: 0.78rem; font-weight: 600; color: var(--grey);
+      padding: 10px 16px; background: var(--white);
+      border-top: 1.5px solid var(--navy);
+      text-align: center;
+    }
+    .float-card {
+      position: absolute; background: var(--white);
+      border: 1.5px solid var(--navy); border-radius: 14px;
+      padding: 12px 16px; max-width: 260px;
+      box-shadow: 0 12px 26px -14px rgba(11, 16, 51, 0.35);
+    }
+    .float-card .label {
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--teal); margin-bottom: 4px;
+    }
+    .float-card strong { font-size: 0.92rem; display: block; line-height: 1.3; }
+    .float-incoming { top: 0; left: -16px; }
+    .float-booked { bottom: 6px; right: -8px; background: var(--teal-pale); }
+
+    /* 3. Tilted Ticker */
+    .ticker-outer {
+      overflow: hidden; padding: 26px 0; background: var(--white);
+    }
+    .ticker-band {
+      background: var(--teal); color: var(--white);
+      border-top: 1.5px solid var(--navy); border-bottom: 1.5px solid var(--navy);
+      transform: rotate(-1.5deg) scale(1.03);
+      padding: 15px 0; overflow: hidden;
+    }
+    .ticker-track {
+      display: flex; width: max-content; gap: 42px;
+      font-weight: 800; font-size: 1rem; letter-spacing: 0.08em; text-transform: uppercase;
+      animation: ticker 22s linear infinite;
+    }
+    .ticker-track span { display: inline-flex; align-items: center; gap: 42px; }
+    .ticker-track span::after { content: "✦"; color: var(--navy); }
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* 4. Problem */
+    .problem-top {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 22px; margin-bottom: 22px;
+    }
+    .pain-grid-2x2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .pain-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .pain-sq {
+      width: 14px; height: 14px; border-radius: 4px;
+      background: var(--teal); border: 1.5px solid var(--navy);
+      margin-bottom: 12px;
+    }
+    .pain-card h3 { font-size: 1.04rem; margin-bottom: 6px; }
+    .pain-card p { font-size: 0.92rem; color: var(--grey); }
+    .photo-card {
+      border: 1.5px solid var(--navy); border-radius: var(--radius);
+      overflow: hidden; background: var(--blue-pale); display: flex; flex-direction: column;
+    }
+    .photo-card .cap {
+      padding: 12px 16px; background: var(--white);
+      border-top: 1.5px solid var(--navy);
+      font-size: 0.84rem; font-weight: 600; color: var(--grey);
+    }
+
+    /* 5. Calculator */
+    .calc-wrap {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: stretch;
+    }
+    .toggle-group {
+      display: inline-flex; border: 1.5px solid var(--navy); border-radius: 999px;
+      padding: 4px; background: var(--blue-pale); margin-bottom: 24px;
+    }
+    .toggle-btn {
+      font-family: inherit; font-weight: 700; font-size: 0.88rem;
+      border: none; background: transparent; color: var(--navy);
+      padding: 9px 18px; border-radius: 999px; cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--navy); color: var(--white); }
+    .slider-row { margin-bottom: 20px; }
+    .slider-row label {
+      display: flex; justify-content: space-between; font-weight: 700; font-size: 0.94rem; margin-bottom: 8px;
+    }
+    .slider-row input[type="range"] {
+      width: 100%; accent-color: var(--teal); cursor: pointer; height: 6px;
+    }
+    .calc-result {
+      background: var(--navy); color: var(--white);
+      border: 1.5px solid var(--navy); border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-teal);
+      padding: 32px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .calc-result .kicker {
+      font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--teal-bright);
+    }
+    .calc-big {
+      font-size: clamp(2.5rem, 4.5vw, 3.6rem); font-weight: 800;
+      color: var(--teal-bright); line-height: 1.05; margin: 12px 0;
+    }
+    .calc-note { font-size: 0.86rem; color: #CBD5E1; margin-top: 10px; }
+
+    /* 6. Meet Jenny */
+    .jenny-grid {
+      display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 36px; align-items: start;
+    }
+    .portrait-row { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+    .portrait {
+      width: 68px; height: 68px; border-radius: 16px;
+      border: 1.5px solid var(--navy); background: var(--teal-pale);
+      display: grid; place-items: center; flex-shrink: 0; font-weight: 800; font-size: 1.4rem; color: var(--navy);
+    }
+    .portrait.olivia { background: var(--navy); color: var(--teal-bright); }
+    .check-list { list-style: none; padding: 0; margin: 18px 0 24px; display: grid; gap: 11px; }
+    .check-list li {
+      position: relative; padding-left: 30px; font-weight: 600; font-size: 0.96rem;
+    }
+    .check-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 1px;
+      width: 21px; height: 21px; border-radius: 6px;
+      background: var(--teal); color: var(--white);
+      display: grid; place-items: center; font-size: 0.78rem; font-weight: 800;
+    }
+    .chat-card { padding: 24px; }
+    .chat-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 14px; border-bottom: 1.5px dashed var(--navy); margin-bottom: 16px;
+    }
+    .bubble {
+      padding: 12px 16px; border-radius: 14px; margin-bottom: 12px;
+      font-size: 0.92rem; border: 1.5px solid var(--navy); max-width: 92%;
+    }
+    .bubble.caller { background: var(--blue-pale); margin-left: auto; }
+    .bubble.jenny { background: var(--teal-pale); }
+    .bubble .who {
+      display: block; font-size: 0.7rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal); margin-bottom: 3px;
+    }
+    .summary-box {
+      margin-top: 16px; padding: 14px 16px;
+      border: 1.5px dashed var(--teal); border-radius: 14px;
+      background: var(--white);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px;
+      font-size: 0.85rem;
+    }
+    .summary-box span { color: var(--grey); font-weight: 600; display: block; font-size: 0.74rem; text-transform: uppercase; }
+    .sample-cap { font-size: 0.8rem; font-weight: 700; color: var(--grey); margin-top: 12px; text-align: right; }
+
+    /* 7. Meet Olivia */
+    .steps-rail {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+      position: relative; margin: 32px 0 28px;
+    }
+    .steps-rail::before {
+      content: ""; position: absolute; top: 24px; left: 10%; right: 10%;
+      border-top: 2px dashed var(--teal); z-index: 0;
+    }
+    .rail-item { text-align: center; position: relative; z-index: 1; }
+    .rail-num {
+      width: 48px; height: 48px; border-radius: 999px;
+      background: var(--navy); color: var(--teal-bright);
+      border: 2px solid var(--navy); font-weight: 800; font-size: 1.05rem;
+      display: grid; place-items: center; margin: 0 auto 12px;
+    }
+    .chips-outline { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .chip-outline {
+      background: var(--white); border: 1.5px solid var(--navy);
+      border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 0.86rem;
+    }
+    .duo-card {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 22px;
+      align-items: center;
+    }
+    .duo-item { display: flex; align-items: center; gap: 16px; }
+
+    /* 8. Workflows */
+    .wf-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 22px; }
+    .tag {
+      display: inline-block; font-size: 0.7rem; font-weight: 800;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .tag.jenny { background: var(--navy); color: var(--teal-bright); }
+    .tag.olivia { background: var(--teal); color: var(--white); }
+    .wf-navy { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .navy-card {
+      background: var(--navy); color: var(--white);
+      border: 1.5px solid var(--navy); border-radius: var(--radius); padding: 26px;
+    }
+    .navy-card p { color: #CBD5E1; margin-top: 8px; font-size: 0.95rem; }
+
+    /* 9. Comparison */
+    .compare-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
+    .compare-list li {
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 16px; border-radius: 12px; font-weight: 600;
+      border: 1.5px solid var(--navy);
+    }
+    .compare-list.without li { background: var(--red-pale); }
+    .compare-list.with li { background: var(--teal-pale); }
+    .mark {
+      width: 24px; height: 24px; border-radius: 6px;
+      display: grid; place-items: center; font-weight: 800; font-size: 0.85rem; flex-shrink: 0;
+    }
+    .mark.x { background: var(--red); color: var(--white); }
+    .mark.ok { background: var(--teal); color: var(--white); }
+
+    /* 10. Audiences */
+    .aud-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 30px; }
+    .aud-card {
+      background: #131B4A; border: 1.5px solid rgba(111, 227, 236, 0.35);
+      border-top: 4px solid var(--teal-bright);
+      border-radius: var(--radius); padding: 22px; color: var(--white);
+    }
+    .aud-card h3 { color: var(--white); margin-bottom: 8px; }
+    .aud-card p { color: #CBD5E1; font-size: 0.92rem; }
+
+    /* 11. How it works */
+    .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 24px; }
+    .how-card { border-left: 5px solid var(--teal); }
+    .pilot-box {
+      background: var(--teal-pale); border: 2px dashed var(--teal);
+      border-radius: var(--radius); padding: 22px 24px; margin-bottom: 20px;
+    }
+    .pricing-line { font-size: 1.02rem; font-weight: 700; }
+
+    /* 12. Trust */
+    .scope-note {
+      border-left: 5px solid var(--teal); background: var(--white);
+      border-top: 1.5px solid var(--navy); border-right: 1.5px solid var(--navy); border-bottom: 1.5px solid var(--navy);
+      border-radius: 12px; padding: 18px 22px; margin-bottom: 26px; font-weight: 600;
+    }
+    .trust-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: center; margin-bottom: 26px; }
+    .compliance-box {
+      background: var(--navy); color: var(--white);
+      border-radius: var(--radius); padding: 26px; border: 1.5px solid var(--navy);
+    }
+    .compliance-box a { color: var(--teal-bright); }
+    .compliance-box ul { margin: 12px 0 0 18px; display: grid; gap: 8px; color: #CBD5E1; font-size: 0.93rem; }
+
+    /* 13. FAQ */
+    .faq-list { display: grid; gap: 12px; max-width: 860px; }
+    details.faq-item {
+      background: var(--white); border: 1.5px solid var(--navy);
+      border-radius: 14px; padding: 16px 20px;
+    }
+    details.faq-item summary {
+      list-style: none; cursor: pointer; font-weight: 700; font-size: 1rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+"; font-size: 1.4rem; color: var(--teal); font-weight: 800; line-height: 1;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { margin-top: 10px; color: var(--grey); font-size: 0.95rem; }
+
+    /* 14. CTA Band */
+    .cta-band {
+      background: linear-gradient(125deg, var(--teal) 0%, var(--navy) 72%);
+      color: var(--white); padding: 64px 0; text-align: center;
+    }
+    .cta-band h2 { color: var(--white); max-width: 680px; margin: 0 auto 14px; }
+    .cta-band p { color: #E2E8F0; max-width: 560px; margin: 0 auto 28px; font-size: 1.04rem; }
+    .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+
+    /* 15. Footer */
+    footer {
+      background: var(--navy); color: #CBD5E1; padding: 48px 0 36px;
+      border-top: 1.5px solid rgba(111, 227, 236, 0.2); font-size: 0.9rem;
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+    .footer-logo img { height: 28px; width: auto; margin-bottom: 12px; }
+    footer a { color: var(--teal-bright); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 7px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.14); padding-top: 18px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 0.82rem; color: #94A3B8;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .problem-top, .calc-wrap, .jenny-grid, .duo-card, .wf-navy, .trust-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .pain-grid-4, .steps-rail { grid-template-columns: 1fr 1fr; }
+      .steps-rail::before { display: none; }
+      .wf-grid, .aud-grid, .how-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .float-incoming, .float-booked { position: static; margin-top: 12px; max-width: none; }
+    }
+    @media (max-width: 600px) {
+      .pain-grid-2x2, .pain-grid-4, .steps-rail, .summary-box { grid-template-columns: 1fr; }
+      .section { padding: 54px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ticker-track { animation: none; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Floating rounded white sticky nav -->
+  <div class="nav-wrap">
+    <header class="nav" role="banner">
+      <a class="nav-logo" href="https://jobgen.ai/">
+        <img src="../../assets/jobgen-logo.png" alt="JobGen.AI logo" onerror="this.style.display='none'" />
+        <span>JobGen.AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#problem">The problem</a>
+        <a href="#jenny">Jenny</a>
+        <a href="#olivia">Olivia</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary" href="https://calendly.com/jobgen-demo/30min" target="_blank" rel="noopener">Book a free demo →</a>
+    </header>
+  </div>
+
+  <main>
+    <!-- 2. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Your front desk has a queue. <span class="teal">Jenny takes the call.</span></h1>
+          <p class="hero-lead">
+            For private colleges and language institutes: Jenny sorts and answers calls and books counselling or placement tests. Olivia follows up consented leads.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://calendly.com/jobgen-demo/30min" target="_blank" rel="noopener">Book a free demo →</a>
+            <a class="btn btn-secondary" href="#sample-call">Hear a sample call</a>
+          </div>
+          <div class="hero-chips">
+            <span class="chip-pale">Answers 24/7</span>
+            <span class="chip-pale">Books placement tests</span>
+            <span class="chip-pale">Several callers at once</span>
+            <span class="chip-pale">Human oversight</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <svg viewBox="0 0 560 360" width="560" height="360" role="img" aria-label="Illustration of a private college campus reception desk with students arriving and Jenny answering incoming phone enquiries">
+              <rect width="560" height="360" fill="#E3F7F9"/>
+              <rect x="0" y="255" width="560" height="105" fill="#F3F7FF"/>
+              <rect x="65" y="72" width="430" height="190" rx="14" fill="#FFFFFF" stroke="#0B1033" stroke-width="2.5"/>
+              <rect x="92" y="102" width="110" height="130" rx="8" fill="#F3F7FF" stroke="#0B1033" stroke-width="2"/>
+              <rect x="225" y="102" width="110" height="130" rx="8" fill="#E3F7F9" stroke="#159CAC" stroke-width="2"/>
+              <rect x="358" y="102" width="110" height="130" rx="8" fill="#F3F7FF" stroke="#0B1033" stroke-width="2"/>
+              <polygon points="48,78 280,22 512,78" fill="#0B1033"/>
+              <rect x="145" y="220" width="270" height="62" rx="10" fill="#159CAC" stroke="#0B1033" stroke-width="2.5"/>
+              <rect x="215" y="236" width="130" height="14" rx="7" fill="#FFFFFF"/>
+              <circle cx="280" cy="166" r="24" fill="#0B1033"/>
+              <text x="280" y="173" text-anchor="middle" fill="#6FE3EC" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">J</text>
+              <line x1="65" y1="262" x2="495" y2="262" stroke="#0B1033" stroke-width="2"/>
+            </svg>
+            <div class="hero-caption">Illustration: campus reception desk supported by Jenny</div>
+          </div>
+
+          <div class="float-card float-incoming">
+            <div class="label">Incoming call · Sunday 4:05 PM</div>
+            <strong>“When is the next English class?”</strong>
+          </div>
+          <div class="float-card float-booked">
+            <div class="label">Booked</div>
+            <strong>Placement test, Monday 11:00 am</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tilted teal ticker -->
+    <div class="ticker-outer" aria-hidden="true">
+      <div class="ticker-band">
+        <div class="ticker-track">
+          <span>Never miss a call</span>
+          <span>Never miss an intake</span>
+          <span>Never miss a student</span>
+          <span>Never miss a call</span>
+          <span>Never miss an intake</span>
+          <span>Never miss a student</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. The problem -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section-head">
+          <h2>A weekend enquiry left until Monday <span class="teal">may already have booked elsewhere.</span></h2>
+          <p>Private colleges juggle walk-ins, rolling intakes, multiple campuses, parents, agents and current students from one small front desk.</p>
+        </div>
+
+        <div class="problem-top">
+          <div class="pain-grid-2x2">
+            <article class="card pain-card">
+              <div class="pain-sq"></div>
+              <h3>One busy front desk</h3>
+              <p>Walk-in students and ringing phones hit the same reception desk at the busiest times of day.</p>
+            </article>
+            <article class="card pain-card">
+              <div class="pain-sq"></div>
+              <h3>Rolling intakes</h3>
+              <p>Frequent short-course and English start dates mean constant availability calls every week.</p>
+            </article>
+            <article class="card pain-card">
+              <div class="pain-sq"></div>
+              <h3>Campus and timetable questions</h3>
+              <p>Callers want approved start dates, session times and the right campus before they apply.</p>
+            </article>
+            <article class="card pain-card">
+              <div class="pain-sq"></div>
+              <h3>Callers with limited English</h3>
+              <p>Rushed front-desk calls lead to missed details, misheard names and repeat enquiries.</p>
+            </article>
+          </div>
+
+          <figure class="photo-card" style="margin:0;">
+            <svg viewBox="0 0 520 310" width="520" height="310" role="img" aria-label="Illustration showing a busy Monday intake queue alongside simultaneous phone calls">
+              <rect width="520" height="310" fill="#F3F7FF"/>
+              <rect x="34" y="34" width="452" height="242" rx="16" fill="#FFFFFF" stroke="#0B1033" stroke-width="2"/>
+              <rect x="64" y="70" width="170" height="14" rx="7" fill="#0B1033"/>
+              <rect x="64" y="96" width="120" height="10" rx="5" fill="#159CAC"/>
+              <rect x="64" y="130" width="180" height="44" rx="10" fill="#FDECEF" stroke="#0B1033" stroke-width="1.5"/>
+              <text x="80" y="157" fill="#C81E3A" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">4 missed calls · 8:35 AM</text>
+              <rect x="64" y="190" width="180" height="44" rx="10" fill="#E3F7F9" stroke="#0B1033" stroke-width="1.5"/>
+              <text x="80" y="217" fill="#0B1033" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">Walk-in queue forming</text>
+              <circle cx="366" cy="146" r="56" fill="#E3F7F9" stroke="#159CAC" stroke-width="3"/>
+              <text x="366" y="142" text-anchor="middle" fill="#0B1033" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">24/7</text>
+              <text x="366" y="164" text-anchor="middle" fill="#5B6478" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="12">Jenny backup</text>
+            </svg>
+            <figcaption class="cap">Illustration: peak intake mornings when walk-ins and calls overlap</figcaption>
+          </figure>
+        </div>
+
+        <div class="pain-grid-4">
+          <article class="card pain-card">
+            <div class="pain-sq"></div>
+            <h3>Agent, parent and student calls mixed</h3>
+            <p>Different caller types share a single line without sorting before the conversation starts.</p>
+          </article>
+          <article class="card pain-card">
+            <div class="pain-sq"></div>
+            <h3>Weekend leads</h3>
+            <p>Enquiries from ads and web forms cool off fast when nobody answers until Monday morning.</p>
+          </article>
+          <article class="card pain-card">
+            <div class="pain-sq"></div>
+            <h3>Missed placement tests</h3>
+            <p>Without reminders and quick rescheduling, booked level tests turn into empty seats.</p>
+          </article>
+          <article class="card pain-card">
+            <div class="pain-sq"></div>
+            <h3>Re-enrolments not followed up</h3>
+            <p>Students finishing a level move on when the next intake isn't followed up in time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Calculator -->
+    <section class="section pale" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <h2>Estimate what <span class="teal">missed enquiries</span> could be costing you</h2>
+          <p>These are your numbers, not ours. Adjust the sliders to match your college.</p>
+        </div>
+
+        <div class="calc-wrap">
+          <div class="card">
+            <div class="toggle-group" role="tablist" aria-label="Course type">
+              <button class="toggle-btn active" type="button" data-course="english" role="tab" aria-selected="true">English language</button>
+              <button class="toggle-btn" type="button" data-course="career" role="tab" aria-selected="false">Career courses</button>
+            </div>
+
+            <div class="slider-row">
+              <label for="missedSlider">
+                <span>Missed enquiries per week</span>
+                <span id="missedVal">8</span>
+              </label>
+              <input id="missedSlider" type="range" min="1" max="50" value="8" />
+            </div>
+
+            <div class="slider-row">
+              <label for="valueSlider">
+                <span>Average student yearly value (AUD)</span>
+                <span id="valueVal">$4,500</span>
+              </label>
+              <input id="valueSlider" type="range" min="500" max="20000" step="250" value="4500" />
+            </div>
+
+            <div class="slider-row">
+              <label for="convSlider">
+                <span>Conversion share (%)</span>
+                <span id="convVal">15%</span>
+              </label>
+              <input id="convSlider" type="range" min="5" max="60" value="15" />
+            </div>
+
+            <p class="muted" style="font-size:0.86rem;">Formula: missed enquiries per week × 52 × average student value × conversion share.</p>
+          </div>
+
+          <div class="calc-result" aria-live="polite">
+            <div class="kicker">Estimated annual enquiry value</div>
+            <div class="calc-big" id="calcTotal">$280,800</div>
+            <p class="calc-note">This is an estimate, not a forecast. Your actual enrolments depend on course fit, intake capacity, follow-up speed and admissions processes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Meet Jenny -->
+    <section class="section" id="jenny">
+      <div class="container jenny-grid">
+        <div>
+          <div class="portrait-row">
+            <div class="portrait" aria-hidden="true">J</div>
+            <div>
+              <h2>Meet <span class="teal">Jenny</span></h2>
+              <p class="muted">Inbound AI receptionist for private colleges</p>
+            </div>
+          </div>
+
+          <ul class="check-list">
+            <li>Answers 24/7</li>
+            <li>Answers approved intake and timetable questions</li>
+            <li>Sorts new, current and agent callers</li>
+            <li>Captures campus and program</li>
+            <li>Books counselling and placement tests</li>
+            <li>Reschedules booked test or counselling slots</li>
+            <li>Routes welfare calls to your team</li>
+            <li>Sends structured summaries after the call</li>
+          </ul>
+
+          <a class="btn btn-primary" href="https://calendly.com/jobgen-demo/30min" target="_blank" rel="noopener">See Jenny live →</a>
+        </div>
+
+        <div class="card featured chat-card" id="sample-call">
+          <div class="chat-head">
+            <div>
+              <h3>Sample call: Sunday English intake</h3>
+              <p class="muted" style="font-size:0.84rem;">Sunday 4:05 PM · City Campus</p>
+            </div>
+            <span class="tag jenny" style="margin:0;">AI Disclosed</span>
+          </div>
+
+          <div class="bubble jenny">
+            <span class="who">Jenny</span>
+            Hello, you've reached admissions. I'm Jenny, an AI receptionist, and this call may be transcribed so our team can assist you. Are you a new student, a current student, or an education agent?
+          </div>
+          <div class="bubble caller">
+            <span class="who">Caller</span>
+            New student. When is the next English class at the city campus?
+          </div>
+          <div class="bubble jenny">
+            <span class="who">Jenny</span>
+            Our next approved General English intake at the city campus starts next Monday. I can book your placement test for Monday at 11:00 am and email the details—would you like that spot?
+          </div>
+          <div class="bubble caller">
+            <span class="who">Caller</span>
+            Yes please, Monday at 11:00 am works for me.
+          </div>
+
+          <div class="summary-box">
+            <div><span>Type</span>New enquiry — English</div>
+            <div><span>Booked</span>Placement test, Mon 11:00 am</div>
+            <div><span>Confirmation</span>SMS &amp; email sent</div>
+            <div><span>Routed to</span>City Campus Admissions</div>
+          </div>
+          <p class="sample-cap">Illustrative call</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Meet Olivia -->
+    <section class="section pale" id="olivia">
+      <div class="container">
+        <div class="section-head">
+          <h2>Meet <span class="teal">Olivia</span> for consented follow-up</h2>
+          <p>Olivia follows up leads within permitted hours after consent and Do Not Call checks, keeping students moving toward application. Every SMS and email includes an unsubscribe option.</p>
+        </div>
+
+        <div class="steps-rail">
+          <div class="rail-item">
+            <div class="rail-num">1</div>
+            <h3>New enquiry</h3>
+          </div>
+          <div class="rail-item">
+            <div class="rail-num">2</div>
+            <h3>Follow-up</h3>
+          </div>
+          <div class="rail-item">
+            <div class="rail-num">3</div>
+            <h3>Placement test</h3>
+          </div>
+          <div class="rail-item">
+            <div class="rail-num">4</div>
+            <h3>Application</h3>
+          </div>
+        </div>
+
+        <div class="chips-outline">
+          <span class="chip-outline">Weekend lead follow-up</span>
+          <span class="chip-outline">Test reminders</span>
+          <span class="chip-outline">No-show follow-up</span>
+          <span class="chip-outline">Re-enrolment</span>
+          <span class="chip-outline">Payment query routing</span>
+          <span class="chip-outline">Intake campaigns</span>
+        </div>
+
+        <div class="card duo-card">
+          <div class="duo-item">
+            <div class="portrait" aria-hidden="true">J</div>
+            <div>
+              <h3>Jenny · Inbound</h3>
+              <p class="muted">Answers course, intake and campus calls 24/7, sorts caller types and books placement tests.</p>
+            </div>
+          </div>
+          <div class="duo-item">
+            <div class="portrait olivia" aria-hidden="true">O</div>
+            <div>
+              <h3>Olivia · Follow-up</h3>
+              <p class="muted">Calls or messages consented leads within weekdays 9am–8pm and Saturday 9am–5pm (no Sundays or national public holidays).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Six workflows -->
+    <section class="section" id="workflows">
+      <div class="container">
+        <div class="section-head">
+          <h2>Six workflows built for <span class="teal">private colleges</span></h2>
+          <p>Each workflow routes clearly to Jenny for inbound calls or Olivia for consented follow-up.</p>
+        </div>
+
+        <div class="wf-grid">
+          <article class="card">
+            <span class="tag jenny">Jenny leads</span>
+            <h3>Intake enquiry</h3>
+            <p class="muted">Shares approved intake dates, campus options and timetable details, then logs the enquiry.</p>
+          </article>
+          <article class="card">
+            <span class="tag olivia">Olivia leads</span>
+            <h3>Weekend lead follow-up</h3>
+            <p class="muted">Follows up consented Friday–Sunday web and ad enquiries within permitted calling hours.</p>
+          </article>
+          <article class="card">
+            <span class="tag jenny">Jenny leads</span>
+            <h3>Placement test booking</h3>
+            <p class="muted">Books an open placement test or counselling slot directly onto Google Calendar or Outlook.</p>
+          </article>
+          <article class="card">
+            <span class="tag olivia">Olivia leads</span>
+            <h3>Re-enrolment</h3>
+            <p class="muted">Reminds eligible students about next-level intakes before their current course ends.</p>
+          </article>
+          <article class="card">
+            <span class="tag jenny">Jenny leads</span>
+            <h3>Agent call routing</h3>
+            <p class="muted">Separates education agent calls from direct students and parents, capturing the agent name.</p>
+          </article>
+          <article class="card">
+            <span class="tag olivia">Olivia leads</span>
+            <h3>Missed test follow-up</h3>
+            <p class="muted">Checks in with students who missed a placement test and offers a new time to rebook.</p>
+          </article>
+        </div>
+
+        <div class="wf-navy">
+          <div class="navy-card">
+            <h3 class="teal-bright">Meeting booking tool</h3>
+            <p>Connects to Google Calendar and Outlook so prospective students and agents can pick open counselling or placement test slots.</p>
+          </div>
+          <div class="navy-card">
+            <h3 class="teal-bright">Lead-generating website</h3>
+            <p>Optional college websites connected to your CRM with intake enquiry forms, Gmail notifications and SMS reminders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Comparison toggle -->
+    <section class="section pale">
+      <div class="container">
+        <div class="section-head">
+          <h2>See the shift on your <span class="teal">front desk</span></h2>
+        </div>
+
+        <div class="card">
+          <div class="toggle-group" role="tablist" aria-label="Comparison view">
+            <button class="toggle-btn active" type="button" data-compare="without" role="tab" aria-selected="true">Without JobGen</button>
+            <button class="toggle-btn" type="button" data-compare="with" role="tab" aria-selected="false">With JobGen</button>
+          </div>
+
+          <ul class="compare-list without" id="compareWithout">
+            <li><span class="mark x">✕</span> Walk-ins and phones compete</li>
+            <li><span class="mark x">✕</span> Weekend leads go cold</li>
+            <li><span class="mark x">✕</span> Agents and students share one line</li>
+            <li><span class="mark x">✕</span> Test no-shows are not chased</li>
+            <li><span class="mark x">✕</span> Class changes get lost</li>
+          </ul>
+
+          <ul class="compare-list with" id="compareWith" hidden>
+            <li><span class="mark ok">✓</span> Jenny answers overflow calls while your desk serves walk-ins</li>
+            <li><span class="mark ok">✓</span> Olivia follows up consented weekend leads within permitted hours</li>
+            <li><span class="mark ok">✓</span> Caller types are sorted and logged before handoff</li>
+            <li><span class="mark ok">✓</span> Automated test reminders and missed-test follow-up keep bookings moving</li>
+            <li><span class="mark ok">✓</span> Class-change requests are summarised and routed to the right team</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Navy audience section -->
+    <section class="section navy">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for how your <span class="teal-bright">institute</span> is run</h2>
+          <p>Configured around your campuses, approved intakes, courses and escalation contacts.</p>
+        </div>
+
+        <div class="aud-grid">
+          <article class="aud-card">
+            <h3>English language colleges</h3>
+            <p>General English, EAP and exam-prep enquiries with rolling weekly or monthly start dates.</p>
+          </article>
+          <article class="aud-card">
+            <h3>Career and business colleges</h3>
+            <p>Diploma and certificate enquiries needing counselling bookings before application.</p>
+          </article>
+          <article class="aud-card">
+            <h3>Creative and design institutes</h3>
+            <p>Campus tour requests, portfolio consults and intake timing questions.</p>
+          </article>
+          <article class="aud-card">
+            <h3>Hospitality training colleges</h3>
+            <p>Short-course intakes, practical timetable details and campus location calls.</p>
+          </article>
+          <article class="aud-card">
+            <h3>Multi-campus institutes</h3>
+            <p>Separate intake calendars, approved scripts and routing rules for each site.</p>
+          </article>
+          <article class="aud-card">
+            <h3>Short course institutes</h3>
+            <p>High-volume date and availability calls for workshops and intensive intakes.</p>
+          </article>
+        </div>
+
+        <a class="btn btn-light" href="https://calendly.com/jobgen-demo/30min" target="_blank" rel="noopener">Book a free demo →</a>
+      </div>
+    </section>
+
+    <!-- 11. How it works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it <span class="teal">works</span></h2>
+          <p>Start simple with approved information, real test calls and clear routing rules.</p>
+        </div>
+
+        <div class="how-grid">
+          <article class="card how-card">
+            <h3>1. Set intakes and rules</h3>
+            <p class="muted" style="margin-top:8px;">Share approved intakes, campuses, timetables and escalation rules for welfare and under-18 callers.</p>
+          </article>
+          <article class="card how-card">
+            <h3>2. Connect calendar and email</h3>
+            <p class="muted" style="margin-top:8px;">Connect Google Calendar or Outlook for bookings, plus Gmail and SMS for confirmations.</p>
+          </article>
+          <article class="card how-card">
+            <h3>3. Test calls then go live</h3>
+            <p class="muted" style="margin-top:8px;">Review sample calls together, refine wording and go live with human oversight.</p>
+          </article>
+        </div>
+
+        <div class="pilot-box">
+          <h3>Suggested pilot</h3>
+          <p style="margin-top:6px;">One campus, one use case, one agreed measure—so your team can evaluate real calls before expanding.</p>
+        </div>
+
+        <p class="pricing-line">
+          From $99/month AUD incl. GST, 300 call minutes, no lock-in. <a href="https://jobgen.ai/pricing/">View full pricing →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 12. Trust & compliance -->
+    <section class="section pale" id="trust">
+      <div class="container">
+        <div class="section-head">
+          <h2>Trust, safety and <span class="teal">clear boundaries</span></h2>
+        </div>
+
+        <div class="scope-note">
+          Jenny does not give visa advice, promise test scores or change fee or attendance records. Under-18 and welfare concerns go to a person; urgent safety or wellbeing calls go to a person under your protocol, or <strong>000</strong> in an emergency.
+        </div>
+
+        <div class="trust-grid">
+          <div class="photo-card">
+            <svg viewBox="0 0 460 280" width="460" height="280" role="img" aria-label="Illustration of human oversight and escalation rules for a college admissions desk">
+              <rect width="460" height="280" fill="#FFFFFF"/>
+              <rect x="34" y="34" width="392" height="212" rx="16" fill="#F3F7FF" stroke="#0B1033" stroke-width="2"/>
+              <circle cx="135" cy="140" r="46" fill="#E3F7F9" stroke="#159CAC" stroke-width="2.5"/>
+              <text x="135" y="146" text-anchor="middle" fill="#0B1033" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14">Jenny AI</text>
+              <line x1="184" y1="140" x2="274" y2="140" stroke="#0B1033" stroke-width="2.5" stroke-dasharray="6 5"/>
+              <circle cx="324" cy="140" r="46" fill="#0B1033"/>
+              <text x="324" y="146" text-anchor="middle" fill="#6FE3EC" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14">Your team</text>
+            </svg>
+            <div class="cap">Illustration: AI triage with human escalation</div>
+          </div>
+
+          <ul class="check-list" style="margin:0;">
+            <li><strong>Controlled access:</strong> Jenny only uses your approved intake, timetable and campus notes.</li>
+            <li><strong>Call escalation:</strong> welfare, under-18, visa and fee-record requests escalate to your staff.</li>
+            <li><strong>Urgent and safety handling:</strong> urgent wellbeing calls follow your protocol, 000 in emergencies.</li>
+            <li><strong>Human oversight:</strong> your team reviews call summaries and controls final enrolment decisions.</li>
+            <li><strong>Handling of information:</strong> JobGen.AI supports your process for privacy disclosure and consent-based follow-up.</li>
+          </ul>
+        </div>
+
+        <div class="compliance-box">
+          <h3 class="teal-bright">Compliance reference (last reviewed 28 December 2026)</h3>
+          <ul>
+            <li>Apply what fits your college: <strong>CRICOS National Code Standard 1</strong>; <strong>ASQA</strong> rules if you are an RTO; <strong>TEQSA</strong> if you are a higher education provider.</li>
+            <li>Commissions to education agents for onshore overseas student transfers are banned from April 2026—no campaign should solicit transfers that breach this. Source: <a href="https://www.teqsa.gov.au/about-us/news-and-events/latest-news/education-agents-and-commissions" target="_blank" rel="noopener noreferrer">TEQSA: Education agents and commissions</a>.</li>
+            <li><strong>Privacy Act:</strong> supports your process for AI disclosure, transcription notice and consent before follow-up messaging. General information only, not legal advice.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently asked <span class="teal">questions</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Can Jenny handle multiple campuses?</summary>
+            <p>Yes. Jenny captures the caller's preferred campus, shares approved intake and timetable information for that location, and routes bookings accordingly.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How are education agent calls handled?</summary>
+            <p>Jenny sorts agent calls separately from direct student and parent calls, records the agent name and routes the enquiry without soliciting prohibited onshore transfer commissions.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What language support is available?</summary>
+            <p>Jenny communicates clearly in English with patient pacing for callers who need extra time. Any additional language options are confirmed during your demo before going live.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How are under-18 students and welfare calls handled?</summary>
+            <p>Jenny never handles welfare concerns alone. Any welfare call—especially involving under-18 students—is escalated to your nominated staff contact, and emergencies are directed to 000.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can Jenny answer payment questions or update fees?</summary>
+            <p>Jenny can share approved general information and route payment enquiries to your team. She never changes fee or attendance records.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does placement test booking work?</summary>
+            <p>Jenny books available placement test or counselling times directly into your connected Google Calendar or Outlook calendar and sends SMS or email confirmation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens with call data and transcripts?</summary>
+            <p>Jenny introduces herself as an AI at the start of the call and gives notice that the call may be transcribed so your team can review summaries. See <a href="https://jobgen.ai/privacy/#security">Privacy &amp; Security</a> for details.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do we get started?</summary>
+            <p>Book a free demo to confirm your campuses, approved intakes, calendar setup and escalation rules. We then run test calls together before going live.</p>
+          </details>
+        </div>
+
+        <p style="margin-top:24px;font-weight:700;">
+          Can't find your answer? <a href="https://jobgen.ai/contact/">Talk to our team →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 14. CTA Band -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Ready to stop losing intakes to voicemail?</h2>
+        <p>See Jenny and Olivia handle private college enquiries, placement tests and consented follow-up in a quick walkthrough.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="https://calendly.com/jobgen-demo/30min" target="_blank" rel="noopener">Book your free demo →</a>
+          <a class="btn btn-outline-light" href="tel:+61283950088">Call +61 2 8395 0088</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <img src="../../assets/jobgen-logo.png" alt="JobGen.AI logo" onerror="this.style.display='none'" />
+          <p><strong style="color:#fff;">JobGen AI Pty Ltd</strong><br />ABN 71 696 826 561</p>
+          <p style="margin-top:10px;">Level 49, 8 Parramatta Square<br />Parramatta NSW 2150</p>
+          <p style="margin-top:10px;"><a href="tel:+61283950088">+61 2 8395 0088</a> · <a href="mailto:hello@jobgen.ai">hello@jobgen.ai</a></p>
+        </div>
+        <div>
+          <strong style="color:#fff;">Related pages</strong>
+          <ul class="footer-links">
+            <li><a href="https://jobgen.ai/industries/rtos/">RTOs</a></li>
+            <li><a href="https://jobgen.ai/industries/coaching/">Coaching</a></li>
+            <li><a href="https://jobgen.ai/pricing/">Pricing</a></li>
+            <li><a href="https://jobgen.ai/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#fff;">Resources</strong>
+          <ul class="footer-links">
+            <li><a href="https://jobgen.ai/privacy/#security">Privacy &amp; Security</a></li>
+            <li><a href="https://jobgen.ai/blog/ai-receptionist-test-calls-australia/">AI receptionist test calls (Australia)</a></li>
+            <li><a href="https://jobgen.ai/contact/">Contact us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Last reviewed 28 December 2026</span>
+        <span>Illustrative content. Features and integrations are confirmed in your demo.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Calculator
+      const missedSlider = document.getElementById('missedSlider');
+      const valueSlider = document.getElementById('valueSlider');
+      const convSlider = document.getElementById('convSlider');
+      const missedVal = document.getElementById('missedVal');
+      const valueVal = document.getElementById('valueVal');
+      const convVal = document.getElementById('convVal');
+      const calcTotal = document.getElementById('calcTotal');
+      const courseBtns = document.querySelectorAll('[data-course]');
+
+      const presets = {
+        english: { missed: 8, value: 4500, conv: 15 },
+        career: { missed: 6, value: 9500, conv: 12 }
+      };
+
+      function fmtAUD(n) {
+        return '$' + Math.round(n).toLocaleString('en-AU');
+      }
+
+      function updateCalc() {
+        const missed = Number(missedSlider.value);
+        const value = Number(valueSlider.value);
+        const conv = Number(convSlider.value);
+        missedVal.textContent = missed;
+        valueVal.textContent = fmtAUD(value);
+        convVal.textContent = conv + '%';
+        calcTotal.textContent = fmtAUD(missed * 52 * value * (conv / 100));
+      }
+
+      courseBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          courseBtns.forEach((b) => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          const p = presets[btn.dataset.course];
+          missedSlider.value = p.missed;
+          valueSlider.value = p.value;
+          convSlider.value = p.conv;
+          updateCalc();
+        });
+      });
+
+      [missedSlider, valueSlider, convSlider].forEach((el) => el.addEventListener('input', updateCalc));
+      updateCalc();
+
+      // Comparison toggle
+      const cmpBtns = document.querySelectorAll('[data-compare]');
+      const withoutList = document.getElementById('compareWithout');
+      const withList = document.getElementById('compareWith');
+
+      cmpBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          cmpBtns.forEach((b) => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          const isWithout = btn.dataset.compare === 'without';
+          withoutList.hidden = !isWithout;
+          withList.hidden = isWithout;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
